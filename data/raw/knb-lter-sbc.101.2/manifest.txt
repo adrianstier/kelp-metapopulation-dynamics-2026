@@ -1,0 +1,6 @@
+Manifest file for knb-lter-sbc.101.2.zip created on Wed Dec 10 20:10:08 UTC 2025
+cavanaugh_etal_mpyrifera_patch_defs_centralCA_20160926.csv (3626338 bytes)
+cavanaugh_etal_mpyrifera_patch_defs_southernCA_20160926.csv (7530268 bytes)
+knb-lter-sbc.101.2.xml (24426 bytes)
+knb-lter-sbc.101.2.txt (13191 bytes)
+knb-lter-sbc.101.2.report.xml (48919 bytes)

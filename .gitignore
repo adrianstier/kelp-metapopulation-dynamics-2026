@@ -1,0 +1,18 @@
+# R specific
+.Rhistory
+.RData
+.Rproj.user/
+
+# Large data files (use Git LFS or download separately)
+*.nc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/

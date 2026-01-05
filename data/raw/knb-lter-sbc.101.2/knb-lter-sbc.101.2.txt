@@ -1,0 +1,457 @@
+
+  
+    
+      uid=sbc,o=LTER,dc=ecoinformatics,dc=org
+      all
+    
+    
+      uid=mobrien,o=LTER,dc=ecoinformatics,dc=org
+      all
+    
+    
+      uid=lkui,o=LTER,dc=ecoinformatics,dc=org
+      all
+    
+    
+      public
+      read
+    
+  
+  
+    doi:10.6073/pasta/97ef540ba3fc62dff50779533bb39466
+    California giant kelp patch definitions 
+    SBC LTER: Spatial definitions of giant kelp (Macrocystis pyrifera) patches in southern and central California
+    
+      Kyle C Cavanaugh
+      			Department of Geography University of California
+			Los Angeles, CA 90095  US
+      kcavanaugh@geog.ucla.edu
+      https://orcid.org/0000-0002-3313-0878
+    
+    
+      David A Siegel
+      			Earth Research Institute University of California
+			Santa Barbara, CA 93106-3060  US
+      805-893-4547
+      davey@eri.ucsb.edu
+      https://orcid.org/0000-0003-1674-3055
+    
+    
+      Peter T Raimondi
+      			Department of Ecology and Evolutionary Biology University of California
+			Santa Cruz, CA 95060  US
+      831-459-5674
+      raimondi@biology.ucsc.edu
+    
+    
+      Filipe Alberto
+      			Department of Biological Sciences University of Wisconsin
+			Milwaukee, WI 53201  US
+      albertof@uwm.edu
+      https://orcid.org/0000-0003-0593-3240
+    
+    2019-10-01
+    English
+    
+      
+  These data describe the spatial definitions of patches of giant kelp,
+  Macrocystis pyrifera, in central and southern California, USA, using a
+  27-year time series of giant kelp canopy biomass from Landsat 5
+  Thematic Mapper satellite imagery (1984-2011). Giant kelp patches were
+  delineated using a spatial synchrony-based method that avoids the
+  consolidation of adjacent, independently fluctuating local populations
+  into "megapatches". The method uses a network theory
+  modularity approach to optimally cluster Landsat pixels into patches
+  based on suitable habitat area (i.e., all areas containing giant kelp,
+  1984-2011) and the spatial synchrony of canopy biomass. These data
+  were described in Cavanaugh, K. C., D. A. Siegel, P. T. Raimondi, and
+  F. A. Alberto. 2014. Patch definition in metapopulation analysis: a
+  graph theory approach to solve the mega-patch problem. Ecology
+  95:316-328. doi:10.1890/13-0221.1 
+
+    
+    
+      remote sensing
+      SBC-LTER Controlled Vocabulary
+    
+    
+      Central California
+      Santa Barbara Channel Islands
+      Southern California
+      Santa Barbara Coastal LTER Places
+    
+    
+      giant kelp
+      Ecological Archives
+    
+    
+      giant kelp
+      Macrocystis pyrifera
+      metapopulation
+      modularity
+      network theory
+      patch dynamics
+      remote sensing
+      spatial autocorrelation
+      synchrony
+      none
+    
+    
+      
+  This data package is released under the Creative Commons License
+  Attribution 4.0 International (CC BY 4.0, see
+  https://creativecommons.org/licenses/by/4.0/). This license states
+  that consumers ("Data Users" herein) may distribute, adapt,
+  reuse, remix, and build upon this work, as long as they give
+  appropriate credit, provide a link to the license, and indicate if
+  changes were made. If redistributed, a Data User may not apply
+  additional restrictions or technological measures that prevent access.
+
+      
+  The Data User has an ethical obligation to cite the data source
+  appropriately in any publication or product that results from its use,
+  and notify the data contact or creator. Communication, collaboration,
+  or co-authorship (as appropriate) with the creators of this data
+  package is encouraged to prevent duplicate research or publication.
+  The Data User is urged to contact the authors of these data if any
+  questions about methodology or results occur. The Data User should
+  realize that these data may be actively used by others for ongoing
+  research and that coordination may be necessary to prevent duplication
+  or inappropriate use. The Data User should realize that
+  misinterpretation may occur if data are used outside of the context of
+  the original study. The Data User should be aware that data are
+  updated periodically and it is the responsibility of the Data User to
+  check for new versions of the data.
+
+      
+  While substantial efforts are made to ensure the accuracy of data and
+  associated documentation, complete accuracy of data sets cannot be
+  guaranteed. This data package (with its components) is made available
+  “as is” and with no warranty of accuracy or fitness for use. The
+  creators of this data package and the repository where these data were
+  obtained shall not be liable for any damages resulting from
+  misinterpretation, use or misuse of the data package or its
+  components.
+
+    
+    
+      
+        http://sbc.lternet.edu/
+      
+    
+    
+      
+        Central California nearshore reefs: Shallow coastal waters of the eastern Pacific from TO DO California, USA to the TO DO California.
+        
+          -120.7536427
+          -117.1293985
+          35.1784175
+          32.50386299
+        
+      
+      
+        Southern California nearshore reefs: Shallow coastal waters of the eastern Pacific from Purisima Point to San Diego, California USA, including the eight Santa Barbara Channel Isands.
+        
+          -122.7832345
+          -120.7891884
+          37.94752509
+          35.17569034
+        
+      
+      
+        
+          
+            1984-03-23
+          
+          
+            2011-11-09
+          
+        
+      
+    
+    
+      Information Manager, Santa Barbara Coastal LTER
+      			Marine Science Institute
+			University of California
+			Santa Barbara, California 93106-6150  United States
+      805 893 2071
+      sbclter@msi.ucsb.edu
+      http://sbc.lternet.edu
+    
+    
+      Santa Barbara Coastal Long Term Ecological Research Project
+    
+    
+      
+        
+          
+            Sampling and Analytical Methodology
+            
+    Patches were delineated from Landsat observations of giant kelp
+    (Macrocystis pyrifera) canopy biomss (see BCO-DMO dataset, Time
+    series data on the biomass and fecundity of giant kelp patches)
+    using a spatial synchrony-based method that avoided the
+    consolidation of adjacent, independently-fluctuating groups of
+    pixels into “megapatches” (detailed methods in Cavanaugh et al.
+    2014). Briefly, a network theory modularity approach was used to
+    optimally cluster Landsat pixels into patches based on suitable
+    habitat area (i.e., all areas containing giant kelp, 1984–2011) and
+    the spatial synchrony of canopy biomass (1984–2011).
+  
+          
+          
+            Data Processing
+            
+    Data have been partitioned into central California patches and
+    southern California patches (including the California Channel
+    Islands). Within each of these two regions, each patch was numbered
+    consecutively (the order of numbers is arbitrary). Presented here is
+    the geographic location (latitude and longitude) of each pixel
+    associated with each patch.
+  
+            
+    Methods are described further in the paper:
+  
+            
+    Castorani, M. C., D. C. Reed, F. Alberto, T. W. Bell, R. D. Simons,
+    K. C. Cavanaugh, D. A. Siegel and P. T. Raimondi. in press.
+    Connectivity structures local populations dynamics: a long-term
+    empirical test in a large metapopulation system. Ecology.
+  
+          
+        
+      
+    
+    
+      Santa Barbara Coastal Long Term Ecological Research Project
+      
+        Dr. Robert Miller
+        			Marine Science Institute
+			University of California
+			Santa Barbara, California 93106-6150  United States
+        805 893 6174
+        miller@msi.ucsb.edu
+        Principal Investigator
+      
+      
+        Dr. Dan Reed
+        			Marine Science Institute
+			University of California
+			Santa Barbara, California 93106-6150  United States
+        805 893 8363
+        dan.reed@lifesci.ucsb.edu
+        Co-principal Investigator
+      
+      
+        Dr. Adrian Stier
+        			Department of Ecology, Evolution and Marine Biology
+			University of California
+			Santa Barbara, California 93106-9260  United States
+        805 893 5467
+        adrian.stier@lifesci.ucsb.edu
+        Co-principal Investigator
+      
+      
+        Dr. Gretchen Hoffman
+        			Department of Ecology, Evolution and Marine Biology
+			University of California
+			Santa Barbara, California 93106-9620  United States
+        805 893 6175
+        hofmann@lifesci.ucsb.edu
+        Co-principal Investigator
+      
+      
+        Dr. David Siegel
+        			Institute for Computational Earth System Science
+			University of California
+			Santa Barbara, California 93106-3060  United States
+        805 893 4547
+        davey@icess.ucsb.edu
+        Co-principal Investigator
+      
+      
+        
+          The primary research objective of the Santa Barbara Coastal LTER is to investigate
+            the importance of land and ocean processes in structuring giant kelp
+            (Macrocystis pyrifera ) forest ecosystems. As in many temperate
+            regions, the shallow rocky reefs in the Santa Barbara Channel, California, are dominated
+            by giant kelp forests. Because of their close proximity to shore, kelp forests are
+            influenced by physical and biological processes occurring on land as well as in the open
+            ocean. SBC LTER research focuses on measuring and modeling the patterns, transport, and
+            processing of material constituents (e.g., nutrients, carbon, sediment, organisms, and
+            pollutants) from terrestrial watersheds and the coastal ocean to these reefs.
+            Specifically, we are examining the effects of these material inputs on the primary
+            production of kelp, and the population dynamics, community structure, and trophic
+            interactions of kelp forest ecosystems.
+        
+      
+      
+        
+          NSF Award OCE-9982105, OCE-0620276, OCE-1232779, OCE-1831937
+        
+      
+    
+    
+      Kelp patch definitions, central California
+      Bounding coordinates for giant kelp (M. pyrifera) patches in southern California
+      
+        cavanaugh_etal_mpyrifera_patch_defs_centralCA_20160926.csv
+        3626338
+        bce8c7e73afb99a0c236365cdd6490c4
+        
+          
+            1
+            \n
+            column
+            
+              ,
+              no
+            
+          
+        
+        
+          
+            https://pasta.lternet.edu/package/data/eml/knb-lter-sbc/101/2/63b296fafc28d2fe2e1ba068fe3cd8e8
+          
+        
+      
+      
+        
+          patch_number
+          Patch ID
+          a string composed of the region and an integer, unique within the region
+          string
+          
+            
+              
+                
+                  any text
+                
+              
+            
+          
+        
+        
+          pixel_latitude
+          Pixel latitude
+          Latitude of center of the Landsat pixel in degrees north
+          decimal
+          
+            
+              
+                degree
+              
+              1e-06
+              
+                real
+              
+            
+          
+        
+        
+          pixel_longitude
+          Pixel longitude
+          Longitude of center of the Landsat pixel in degrees east
+          decimal
+          
+            
+              
+                degree
+              
+              1e-06
+              
+                real
+              
+            
+          
+        
+      
+      97989
+    
+    
+      Kelp patch definitions, southern California
+      Bounding coordinates for giant kelp (M. pyrifera) patches in southern California
+      
+        cavanaugh_etal_mpyrifera_patch_defs_southernCA_20160926.csv
+        7530268
+        f71e2173ba4259fa776a0279cdd5e46a
+        
+          
+            1
+            \n
+            column
+            
+              ,
+              no
+            
+          
+        
+        
+          
+            https://pasta.lternet.edu/package/data/eml/knb-lter-sbc/101/2/0d416cc00ad948c6befb2a97e9db6414
+          
+        
+      
+      
+        
+          patch_number
+          Patch ID
+          a string composed of the region and an integer, unique within the region
+          string
+          
+            
+              
+                
+                  any text
+                
+              
+            
+          
+        
+        
+          pixel_latitude
+          Pixel latitude
+          Latitude of center of the Landsat pixel in degrees north
+          decimal
+          
+            
+              
+                degree
+              
+              1e-06
+              
+                real
+              
+            
+          
+        
+        
+          pixel_longitude
+          Pixel longitude
+          Longitude of center of the Landsat pixel in degrees east
+          decimal
+          
+            
+              
+                degree
+              
+              1e-06
+              
+                real
+              
+            
+          
+        
+      
+      206241
+    
+  
+  
+    
+      
+        
+          360 degrees comprise a unit circle.
+        
+      
+    
+  

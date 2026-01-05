@@ -1,0 +1,547 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml packageId="knb-lter-sbc.101.2"
+  system="https://pasta.edirepository.org"
+  xmlns:eml="eml://ecoinformatics.org/eml-2.1.1"
+  xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.1.1 http://nis.lternet.edu/schemas/EML/eml-2.1.1/eml.xsd">
+  <access authSystem="https://pasta.edirepository.org/authentication"
+    order="allowFirst" scope="document" system="https://pasta.edirepository.org">
+    <allow>
+      <principal>uid=sbc,o=LTER,dc=ecoinformatics,dc=org</principal>
+      <permission>all</permission>
+    </allow>
+    <allow>
+      <principal>uid=mobrien,o=LTER,dc=ecoinformatics,dc=org</principal>
+      <permission>all</permission>
+    </allow>
+    <allow>
+      <principal>uid=lkui,o=LTER,dc=ecoinformatics,dc=org</principal>
+      <permission>all</permission>
+    </allow>
+    <allow>
+      <principal>public</principal>
+      <permission>read</permission>
+    </allow>
+  </access>
+  <dataset>
+    <alternateIdentifier system="https://doi.org">doi:10.6073/pasta/97ef540ba3fc62dff50779533bb39466</alternateIdentifier>
+    <shortName>California giant kelp patch definitions </shortName>
+    <title>SBC LTER: Spatial definitions of giant kelp (Macrocystis pyrifera) patches in southern and central California</title>
+    <creator>
+      <individualName>
+        <givenName>Kyle C</givenName>
+        <surName>Cavanaugh</surName>
+      </individualName>
+      <address>
+        <deliveryPoint>Department of Geography University of California</deliveryPoint>
+        <city>Los Angeles</city>
+        <administrativeArea>CA</administrativeArea>
+        <postalCode>90095</postalCode>
+        <country>US</country>
+      </address>
+      <electronicMailAddress>kcavanaugh@geog.ucla.edu</electronicMailAddress>
+      <userId directory="https://orcid.org/">https://orcid.org/0000-0002-3313-0878</userId>
+    </creator>
+    <creator>
+      <individualName>
+        <givenName>David A</givenName>
+        <surName>Siegel</surName>
+      </individualName>
+      <address>
+        <deliveryPoint>Earth Research Institute University of California</deliveryPoint>
+        <city>Santa Barbara</city>
+        <administrativeArea>CA</administrativeArea>
+        <postalCode>93106-3060</postalCode>
+        <country>US</country>
+      </address>
+      <phone>805-893-4547</phone>
+      <electronicMailAddress>davey@eri.ucsb.edu</electronicMailAddress>
+      <userId directory="https://orcid.org/">https://orcid.org/0000-0003-1674-3055</userId>
+    </creator>
+    <creator>
+      <individualName>
+        <givenName>Peter T</givenName>
+        <surName>Raimondi</surName>
+      </individualName>
+      <address>
+        <deliveryPoint>Department of Ecology and Evolutionary Biology University of California</deliveryPoint>
+        <city>Santa Cruz</city>
+        <administrativeArea>CA</administrativeArea>
+        <postalCode>95060</postalCode>
+        <country>US</country>
+      </address>
+      <phone>831-459-5674</phone>
+      <electronicMailAddress>raimondi@biology.ucsc.edu</electronicMailAddress>
+    </creator>
+    <creator>
+      <individualName>
+        <givenName>Filipe</givenName>
+        <surName>Alberto</surName>
+      </individualName>
+      <address>
+        <deliveryPoint>Department of Biological Sciences University of Wisconsin</deliveryPoint>
+        <city>Milwaukee</city>
+        <administrativeArea>WI</administrativeArea>
+        <postalCode>53201</postalCode>
+        <country>US</country>
+      </address>
+      <electronicMailAddress>albertof@uwm.edu</electronicMailAddress>
+      <userId directory="https://orcid.org/">https://orcid.org/0000-0003-0593-3240</userId>
+    </creator>
+    <pubDate>2019-10-01</pubDate>
+    <language>English</language>
+    <abstract>
+      <para>
+  These data describe the spatial definitions of patches of giant kelp,
+  Macrocystis pyrifera, in central and southern California, USA, using a
+  27-year time series of giant kelp canopy biomass from Landsat 5
+  Thematic Mapper satellite imagery (1984-2011). Giant kelp patches were
+  delineated using a spatial synchrony-based method that avoids the
+  consolidation of adjacent, independently fluctuating local populations
+  into "megapatches". The method uses a network theory
+  modularity approach to optimally cluster Landsat pixels into patches
+  based on suitable habitat area (i.e., all areas containing giant kelp,
+  1984-2011) and the spatial synchrony of canopy biomass. These data
+  were described in Cavanaugh, K. C., D. A. Siegel, P. T. Raimondi, and
+  F. A. Alberto. 2014. Patch definition in metapopulation analysis: a
+  graph theory approach to solve the mega-patch problem. Ecology
+  95:316-328. doi:10.1890/13-0221.1 
+</para>
+    </abstract>
+    <keywordSet>
+      <keyword keywordType="theme">remote sensing</keyword>
+      <keywordThesaurus>SBC-LTER Controlled Vocabulary</keywordThesaurus>
+    </keywordSet>
+    <keywordSet>
+      <keyword keywordType="place">Central California</keyword>
+      <keyword keywordType="place">Santa Barbara Channel Islands</keyword>
+      <keyword keywordType="place">Southern California</keyword>
+      <keywordThesaurus>Santa Barbara Coastal LTER Places</keywordThesaurus>
+    </keywordSet>
+    <keywordSet>
+      <keyword keywordType="theme">giant kelp</keyword>
+      <keywordThesaurus>Ecological Archives</keywordThesaurus>
+    </keywordSet>
+    <keywordSet>
+      <keyword keywordType="taxonomic">giant kelp</keyword>
+      <keyword keywordType="taxonomic">Macrocystis pyrifera</keyword>
+      <keyword keywordType="theme">metapopulation</keyword>
+      <keyword keywordType="theme">modularity</keyword>
+      <keyword keywordType="theme">network theory</keyword>
+      <keyword keywordType="theme">patch dynamics</keyword>
+      <keyword keywordType="theme">remote sensing</keyword>
+      <keyword keywordType="theme">spatial autocorrelation</keyword>
+      <keyword keywordType="theme">synchrony</keyword>
+      <keywordThesaurus>none</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>
+  This data package is released under the Creative Commons License
+  Attribution 4.0 International (CC BY 4.0, see
+  https://creativecommons.org/licenses/by/4.0/). This license states
+  that consumers ("Data Users" herein) may distribute, adapt,
+  reuse, remix, and build upon this work, as long as they give
+  appropriate credit, provide a link to the license, and indicate if
+  changes were made. If redistributed, a Data User may not apply
+  additional restrictions or technological measures that prevent access.
+</para>
+      <para>
+  The Data User has an ethical obligation to cite the data source
+  appropriately in any publication or product that results from its use,
+  and notify the data contact or creator. Communication, collaboration,
+  or co-authorship (as appropriate) with the creators of this data
+  package is encouraged to prevent duplicate research or publication.
+  The Data User is urged to contact the authors of these data if any
+  questions about methodology or results occur. The Data User should
+  realize that these data may be actively used by others for ongoing
+  research and that coordination may be necessary to prevent duplication
+  or inappropriate use. The Data User should realize that
+  misinterpretation may occur if data are used outside of the context of
+  the original study. The Data User should be aware that data are
+  updated periodically and it is the responsibility of the Data User to
+  check for new versions of the data.
+</para>
+      <para>
+  While substantial efforts are made to ensure the accuracy of data and
+  associated documentation, complete accuracy of data sets cannot be
+  guaranteed. This data package (with its components) is made available
+  “as is” and with no warranty of accuracy or fitness for use. The
+  creators of this data package and the repository where these data were
+  obtained shall not be liable for any damages resulting from
+  misinterpretation, use or misuse of the data package or its
+  components.
+</para>
+    </intellectualRights>
+    <distribution>
+      <online>
+        <url function="information">http://sbc.lternet.edu/</url>
+      </online>
+    </distribution>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Central California nearshore reefs: Shallow coastal waters of the eastern Pacific from TO DO California, USA to the TO DO California.</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-120.7536427</westBoundingCoordinate>
+          <eastBoundingCoordinate>-117.1293985</eastBoundingCoordinate>
+          <northBoundingCoordinate>35.1784175</northBoundingCoordinate>
+          <southBoundingCoordinate>32.50386299</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Southern California nearshore reefs: Shallow coastal waters of the eastern Pacific from Purisima Point to San Diego, California USA, including the eight Santa Barbara Channel Isands.</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-122.7832345</westBoundingCoordinate>
+          <eastBoundingCoordinate>-120.7891884</eastBoundingCoordinate>
+          <northBoundingCoordinate>37.94752509</northBoundingCoordinate>
+          <southBoundingCoordinate>35.17569034</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>1984-03-23</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2011-11-09</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+    </coverage>
+    <contact>
+      <positionName>Information Manager, Santa Barbara Coastal LTER</positionName>
+      <address scope="document">
+        <deliveryPoint>Marine Science Institute</deliveryPoint>
+        <deliveryPoint>University of California</deliveryPoint>
+        <city>Santa Barbara</city>
+        <administrativeArea>California</administrativeArea>
+        <postalCode>93106-6150</postalCode>
+        <country>United States</country>
+      </address>
+      <phone phonetype="voice">805 893 2071</phone>
+      <electronicMailAddress>sbclter@msi.ucsb.edu</electronicMailAddress>
+      <onlineUrl>http://sbc.lternet.edu</onlineUrl>
+    </contact>
+    <publisher>
+      <organizationName>Santa Barbara Coastal Long Term Ecological Research Project</organizationName>
+    </publisher>
+    <methods>
+      <methodStep>
+        <description>
+          <section>
+            <title>Sampling and Analytical Methodology</title>
+            <para>
+    Patches were delineated from Landsat observations of giant kelp
+    (Macrocystis pyrifera) canopy biomss (see BCO-DMO dataset, Time
+    series data on the biomass and fecundity of giant kelp patches)
+    using a spatial synchrony-based method that avoided the
+    consolidation of adjacent, independently-fluctuating groups of
+    pixels into “megapatches” (detailed methods in Cavanaugh et al.
+    2014). Briefly, a network theory modularity approach was used to
+    optimally cluster Landsat pixels into patches based on suitable
+    habitat area (i.e., all areas containing giant kelp, 1984–2011) and
+    the spatial synchrony of canopy biomass (1984–2011).
+  </para>
+          </section>
+          <section>
+            <title>Data Processing</title>
+            <para>
+    Data have been partitioned into central California patches and
+    southern California patches (including the California Channel
+    Islands). Within each of these two regions, each patch was numbered
+    consecutively (the order of numbers is arbitrary). Presented here is
+    the geographic location (latitude and longitude) of each pixel
+    associated with each patch.
+  </para>
+            <para>
+    Methods are described further in the paper:
+  </para>
+            <para>
+    Castorani, M. C., D. C. Reed, F. Alberto, T. W. Bell, R. D. Simons,
+    K. C. Cavanaugh, D. A. Siegel and P. T. Raimondi. in press.
+    Connectivity structures local populations dynamics: a long-term
+    empirical test in a large metapopulation system. Ecology.
+  </para>
+          </section>
+        </description>
+      </methodStep>
+    </methods>
+    <project>
+      <title>Santa Barbara Coastal Long Term Ecological Research Project</title>
+      <personnel scope="document">
+        <individualName>
+          <salutation>Dr.</salutation>
+          <givenName>Robert</givenName>
+          <surName>Miller</surName>
+        </individualName>
+        <address scope="document">
+          <deliveryPoint>Marine Science Institute</deliveryPoint>
+          <deliveryPoint>University of California</deliveryPoint>
+          <city>Santa Barbara</city>
+          <administrativeArea>California</administrativeArea>
+          <postalCode>93106-6150</postalCode>
+          <country>United States</country>
+        </address>
+        <phone phonetype="voice">805 893 6174</phone>
+        <electronicMailAddress>miller@msi.ucsb.edu</electronicMailAddress>
+        <role>Principal Investigator</role>
+      </personnel>
+      <personnel scope="document">
+        <individualName>
+          <salutation>Dr.</salutation>
+          <givenName>Dan</givenName>
+          <surName>Reed</surName>
+        </individualName>
+        <address scope="document">
+          <deliveryPoint>Marine Science Institute</deliveryPoint>
+          <deliveryPoint>University of California</deliveryPoint>
+          <city>Santa Barbara</city>
+          <administrativeArea>California</administrativeArea>
+          <postalCode>93106-6150</postalCode>
+          <country>United States</country>
+        </address>
+        <phone phonetype="voice">805 893 8363</phone>
+        <electronicMailAddress>dan.reed@lifesci.ucsb.edu</electronicMailAddress>
+        <role>Co-principal Investigator</role>
+      </personnel>
+      <personnel scope="document">
+        <individualName>
+          <salutation>Dr.</salutation>
+          <givenName>Adrian</givenName>
+          <surName>Stier</surName>
+        </individualName>
+        <address scope="document">
+          <deliveryPoint>Department of Ecology, Evolution and Marine Biology</deliveryPoint>
+          <deliveryPoint>University of California</deliveryPoint>
+          <city>Santa Barbara</city>
+          <administrativeArea>California</administrativeArea>
+          <postalCode>93106-9260</postalCode>
+          <country>United States</country>
+        </address>
+        <phone phonetype="voice">805 893 5467</phone>
+        <electronicMailAddress>adrian.stier@lifesci.ucsb.edu</electronicMailAddress>
+        <role>Co-principal Investigator</role>
+      </personnel>
+      <personnel scope="document">
+        <individualName>
+          <salutation>Dr.</salutation>
+          <givenName>Gretchen</givenName>
+          <surName>Hoffman</surName>
+        </individualName>
+        <address scope="document">
+          <deliveryPoint>Department of Ecology, Evolution and Marine Biology</deliveryPoint>
+          <deliveryPoint>University of California</deliveryPoint>
+          <city>Santa Barbara</city>
+          <administrativeArea>California</administrativeArea>
+          <postalCode>93106-9620</postalCode>
+          <country>United States</country>
+        </address>
+        <phone phonetype="voice">805 893 6175</phone>
+        <electronicMailAddress>hofmann@lifesci.ucsb.edu</electronicMailAddress>
+        <role>Co-principal Investigator</role>
+      </personnel>
+      <personnel scope="document">
+        <individualName>
+          <salutation>Dr.</salutation>
+          <givenName>David</givenName>
+          <surName>Siegel</surName>
+        </individualName>
+        <address scope="document">
+          <deliveryPoint>Institute for Computational Earth System Science</deliveryPoint>
+          <deliveryPoint>University of California</deliveryPoint>
+          <city>Santa Barbara</city>
+          <administrativeArea>California</administrativeArea>
+          <postalCode>93106-3060</postalCode>
+          <country>United States</country>
+        </address>
+        <phone phonetype="voice">805 893 4547</phone>
+        <electronicMailAddress>davey@icess.ucsb.edu</electronicMailAddress>
+        <role>Co-principal Investigator</role>
+      </personnel>
+      <abstract>
+        <section>
+          <para>The primary research objective of the Santa Barbara Coastal LTER is to investigate
+            the importance of land and ocean processes in structuring giant kelp
+            (<emphasis>Macrocystis pyrifera</emphasis> ) forest ecosystems. As in many temperate
+            regions, the shallow rocky reefs in the Santa Barbara Channel, California, are dominated
+            by giant kelp forests. Because of their close proximity to shore, kelp forests are
+            influenced by physical and biological processes occurring on land as well as in the open
+            ocean. SBC LTER research focuses on measuring and modeling the patterns, transport, and
+            processing of material constituents (e.g., nutrients, carbon, sediment, organisms, and
+            pollutants) from terrestrial watersheds and the coastal ocean to these reefs.
+            Specifically, we are examining the effects of these material inputs on the primary
+            production of kelp, and the population dynamics, community structure, and trophic
+            interactions of kelp forest ecosystems.</para>
+        </section>
+      </abstract>
+      <funding>
+        <section>
+          <para>NSF Award OCE-9982105, OCE-0620276, OCE-1232779, OCE-1831937</para>
+        </section>
+      </funding>
+    </project>
+    <dataTable>
+      <entityName>Kelp patch definitions, central California</entityName>
+      <entityDescription>Bounding coordinates for giant kelp (M. pyrifera) patches in southern California</entityDescription>
+      <physical>
+        <objectName>cavanaugh_etal_mpyrifera_patch_defs_centralCA_20160926.csv</objectName>
+        <size unit="byte">3626338</size>
+        <authentication method="MD5">bce8c7e73afb99a0c236365cdd6490c4</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>\n</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+              <collapseDelimiters>no</collapseDelimiters>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://pasta.lternet.edu/package/data/eml/knb-lter-sbc/101/2/63b296fafc28d2fe2e1ba068fe3cd8e8</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>patch_number</attributeName>
+          <attributeLabel>Patch ID</attributeLabel>
+          <attributeDefinition>a string composed of the region and an integer, unique within the region</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>any text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>pixel_latitude</attributeName>
+          <attributeLabel>Pixel latitude</attributeLabel>
+          <attributeDefinition>Latitude of center of the Landsat pixel in degrees north</attributeDefinition>
+          <storageType>decimal</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <precision>1e-06</precision>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>pixel_longitude</attributeName>
+          <attributeLabel>Pixel longitude</attributeLabel>
+          <attributeDefinition>Longitude of center of the Landsat pixel in degrees east</attributeDefinition>
+          <storageType>decimal</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <precision>1e-06</precision>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+      <numberOfRecords>97989</numberOfRecords>
+    </dataTable>
+    <dataTable>
+      <entityName>Kelp patch definitions, southern California</entityName>
+      <entityDescription>Bounding coordinates for giant kelp (M. pyrifera) patches in southern California</entityDescription>
+      <physical>
+        <objectName>cavanaugh_etal_mpyrifera_patch_defs_southernCA_20160926.csv</objectName>
+        <size unit="byte">7530268</size>
+        <authentication method="MD5">f71e2173ba4259fa776a0279cdd5e46a</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>\n</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+              <collapseDelimiters>no</collapseDelimiters>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://pasta.lternet.edu/package/data/eml/knb-lter-sbc/101/2/0d416cc00ad948c6befb2a97e9db6414</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute>
+          <attributeName>patch_number</attributeName>
+          <attributeLabel>Patch ID</attributeLabel>
+          <attributeDefinition>a string composed of the region and an integer, unique within the region</attributeDefinition>
+          <storageType>string</storageType>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>any text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>pixel_latitude</attributeName>
+          <attributeLabel>Pixel latitude</attributeLabel>
+          <attributeDefinition>Latitude of center of the Landsat pixel in degrees north</attributeDefinition>
+          <storageType>decimal</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <precision>1e-06</precision>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+        <attribute>
+          <attributeName>pixel_longitude</attributeName>
+          <attributeLabel>Pixel longitude</attributeLabel>
+          <attributeDefinition>Longitude of center of the Landsat pixel in degrees east</attributeDefinition>
+          <storageType>decimal</storageType>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <precision>1e-06</precision>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+      <numberOfRecords>206241</numberOfRecords>
+    </dataTable>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <unitList>
+        <unit abbreviation="°" id="degree" multiplierToSI="0.0174532924"
+          name="degree" parentSI="radian" unitType="angle">
+          <description>360 degrees comprise a unit circle.</description>
+        </unit>
+      </unitList>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>
