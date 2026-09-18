@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "main_works": 169,
+  "active_pdf_files": 170,
+  "authored_annotations": 169,
+  "relative_links_checked": 993,
+  "unique_main_checksums": 169,
+  "pdf_integrity_and_page_counts": "checked",
+  "original_local_copy_checksums": "checked where local source still exists",
+  "scientific_review": "Targeted passage review; validation does not establish complete reading or scientific correctness",
+  "errors": []
+}

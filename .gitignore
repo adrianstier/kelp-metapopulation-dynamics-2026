@@ -16,3 +16,15 @@ Thumbs.db
 
 # Claude
 .claude/
+
+# Local research library: source documents and private discovery snapshots
+literature/pdfs/
+literature/text/
+literature/archive/
+literature/quarantine/
+literature/index/*
+!literature/index/library.csv
+!literature/index/library.json
+!literature/index/reading_status.csv
+!literature/index/build_summary.json
+!literature/index/validation.json

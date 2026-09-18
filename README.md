@@ -133,3 +133,12 @@ source("R/03_exploratory.R")
 
 - Project lead: Adrian Stier (astier@ucsb.edu)
 - SBC LTER data: Li Kui (lkui@ucsb.edu)
+
+## Literature
+
+The [project literature library](literature/LITERATURE.md) contains **169 verified main PDFs**, a separate supplement, and an [annotated bibliography](literature/ANNOTATED_BIBLIOGRAPHY.md) with findings, limitations, model uses and explicit reading coverage. It draws on local repository literature, the central catalog and a live Zotero API search. [Model implications and data priorities](literature/MODEL_IMPLICATIONS.md) connect the evidence to canopy observation, biomass at return and future connectivity tests.
+
+Use the [CSV index](literature/index/library.csv), [JSON index](literature/index/library.json), or [BibTeX](literature/references.bib) for citation management. [Six missing main PDFs](literature/MISSING_PDFS.md), corrected identities and duplicate records remain explicit in the [provenance audit](literature/PROVENANCE.md). Most annotations are based on targeted full-text review, not cover-to-cover verification.
+
+
+The PDF collection, extracted full text and raw discovery snapshots are local-only. GitHub contains the annotated bibliography and citation indexes; PDF and audit-source links require the local collection.
